@@ -2680,7 +2680,7 @@ Example (from MCQ):
 * Miss = 30 ns
 * Hit ratio = 80%
 
-Average = **8.4 ns**
+Average = **9 ns**
 
 📌 **MCQ gold**
 
