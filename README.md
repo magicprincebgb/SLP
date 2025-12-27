@@ -325,7 +325,7 @@ These appear **A LOT** in MCQs and labs.
 | Operator | Meaning     |    |
 | -- | -- | -- |
 | `&`      | AND         |    |
-| `        | `           | OR |
+| `|`      | OR          |    |
 | `^`      | XOR         |    |
 | `~`      | NOT         |    |
 | `<<`     | Left shift  |    |
