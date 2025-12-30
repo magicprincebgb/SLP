@@ -343,7 +343,7 @@ printf("%d",sizeof(struct data) + sizeof(max));
 
 ```
 
-* **Correct Answer:** B. 60
+* **Correct Answer:** A. 52
 
 
 
